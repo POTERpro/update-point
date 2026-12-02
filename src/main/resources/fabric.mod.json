@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "simplewaypoints",
+  "version": "${version}",
+  "name": "Simple Waypoints / Метки",
+  "description": "Метки с названием, координатами и цветом. Клавиша B — меню.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.simplewaypoints.WaypointsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": ">=26.3-",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
